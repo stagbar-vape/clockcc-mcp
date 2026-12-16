@@ -1,5 +1,7 @@
 # ClockCC MCP Server
 
+[![ClockCC MCP connector](https://glama.ai/mcp/connectors/com.clockcc/clockcc/badges/score.svg)](https://glama.ai/mcp/connectors/com.clockcc/clockcc)
+
 ClockCC is a free, no-key MCP server with 10 read-only tools for world time, time-zone conversion, meeting slots, DST changes, sunrise/sunset, public holidays, and exchange rates — every answer cited to its source page with an as-of timestamp.
 
 - **Endpoint:** `https://clockcc.com/mcp` (Streamable HTTP, stateless JSON-RPC 2.0)
