@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "clockcc": {
+      "type": "http",
+      "url": "https://clockcc.com/mcp"
+    }
+  }
+}
