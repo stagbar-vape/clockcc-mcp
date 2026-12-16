@@ -1,0 +1,9 @@
+{
+  "name": "clockcc",
+  "description": "ClockCC MCP server — free, no-key world time, time zones, DST, holidays, sun times and exchange rates. Remote endpoint https://clockcc.com/mcp",
+  "version": "1.0.0",
+  "author": { "name": "Matthew Ma" },
+  "homepage": "https://clockcc.com/mcp-docs",
+  "repository": "https://github.com/stagbar-vape/clockcc-mcp",
+  "license": "MIT"
+}

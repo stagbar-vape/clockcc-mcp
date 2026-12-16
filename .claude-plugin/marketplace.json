@@ -1,0 +1,7 @@
+{
+  "name": "clockcc",
+  "owner": { "name": "Matthew Ma" },
+  "plugins": [
+    { "name": "clockcc", "source": "./" }
+  ]
+}
